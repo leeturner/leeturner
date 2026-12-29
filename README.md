@@ -28,11 +28,11 @@ Runs [Brighton Kotlin](https://www.meetup.com/Brighton-Kotlin/) & [Brighton JUG]
 ### 📕 Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Letting a coding agent test a Micronaut app that uses Auth0](https://leeturner.me/post/agent-verification/)
 - [My static site wasn&#39;t as secure as I thought](https://leeturner.me/post/static-site-security/)
 - [arrow-detekt-rules - Catching Arrow Mistakes with detekt](https://leeturner.me/post/arrow-detekt-rules/)
 - [mtui - A Terminal UI for Micronaut Launch](https://leeturner.me/post/micronaut-launch-tui/)
 - [wiremock-blns-extension - Naughty Strings for WireMock](https://leeturner.me/post/wiremock-blns-extension/)
-- [Introducing wiremock-micronaut](https://leeturner.me/post/wiremock-micronaut/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [more blog posts...](https://leeturner.me/)
